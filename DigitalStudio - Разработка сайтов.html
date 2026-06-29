@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)file:///C:/Users/163526/Downloads/index_1.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigitalStudio - Разработка сайтов, Telegram-ботов и SEO-продвижение в Ташкенте</title>
+  <meta name="description" content="Разработка сайтов под ключ, создание Telegram-ботов и SEO-продвижение бизнеса в Ташкенте">
+  
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="./DigitalStudio - Разработка сайтов_files/tabler-icons.min.css">
+  
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #0A0A0A; color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .site { background: #0A0A0A; color: #fff; min-height: 100vh; display: flex; flex-direction: column; }
+    
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 28px; border-bottom: 1px solid rgba(255,255,255,0.1); background: #0A0A0A; }
+    .nav-logo { font-size: 15px; font-weight: 600; color: #2563EB; }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links span { font-size: 12px; color: rgba(255,255,255,0.6); cursor: pointer; }
+    
+    .page-nav { display: flex; gap: 8px; padding: 14px 28px; background: #111; border-bottom: 1px solid rgba(255,255,255,0.07); flex-wrap: wrap; }
+    
+    .wbtn { font-size: 12px; font-weight: 600; cursor: pointer; padding: 9px 18px; border-radius: 8px; border: 2px solid #ffffff; background: #ffffff; color: #0A0A0A; transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease; }
+    .wbtn:hover { background: #2563EB; color: #ffffff; border-color: #2563EB; }
+    .wbtn.active { background: #2563EB; color: #ffffff; border-color: #2563EB; }
+    .wbtn.full { width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px; }
+    .wbtn.sm { font-size: 11px; padding: 7px 14px; }
+    .wbtn.lg { font-size: 13px; padding: 11px 24px; }
+    
+    .hero { padding: 56px 28px 48px; }
+    .badge { display: inline-block; background: rgba(37,99,235,0.15); color: #60a5fa; font-size: 11px; padding: 4px 12px; border-radius: 20px; border: 1px solid rgba(37,99,235,0.3); margin-bottom: 20px; }
+    .hero h1 { font-size: 28px; font-weight: 600; line-height: 1.3; margin-bottom: 14px; color: #fff; }
+    .hero h1 em { color: #2563EB; font-style: normal; }
+    .hero p { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.7; max-width: 440px; margin-bottom: 28px; }
+    .hero-btns { display: flex; gap: 12px; }
+    
+    .divider { height: 1px; background: rgba(255,255,255,0.07); margin: 0 28px; }
+    .section { padding: 36px 28px; }
+    .slabel { font-size: 10px; color: #2563EB; letter-spacing: 0.1em; margin-bottom: 6px; text-transform: uppercase; }
+    .stitle { font-size: 20px; font-weight: 600; margin-bottom: 22px; color: #fff; }
+    
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .card { background: #151515; border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; padding: 18px; }
+    .card-ico { width: 36px; height: 36px; background: rgba(37,99,235,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; color: #60a5fa; font-size: 18px; }
+    .card h3 { font-size: 13px; font-weight: 600; margin-bottom: 8px; color: #fff; }
+    .card ul { list-style: none; }
+    .card ul li { font-size: 11px; color: rgba(255,255,255,0.45); padding: 2px 0; display: flex; align-items: center; gap: 6px; }
+    .card ul li::before { content: ''; width: 3px; height: 3px; background: #2563EB; border-radius: 50%; flex-shrink: 0; }
+    
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+    .why-item { background: #151515; border: 1px solid rgba(255,255,255,0.07); border-radius: 8px; padding: 14px; display: flex; gap: 10px; }
+    .why-n { font-size: 11px; color: #2563EB; font-weight: 700; flex-shrink: 0; }
+    .why-item p { font-size: 12px; color: rgba(255,255,255,0.7); line-height: 1.5; }
+    
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 0; }
+    .step { text-align: center; padding: 0 6px; }
+    .step-dot { width: 32px; height: 32px; background: #2563EB; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: #fff; margin: 0 auto 8px; position: relative; }
+    .step-dot::after { content: ''; position: absolute; left: 32px; top: 50%; width: calc(100% + 12px); height: 1px; background: rgba(37,99,235,0.3); }
+    .step:last-child .step-dot::after { display: none; }
+    .step p { font-size: 11px; color: rgba(255,255,255,0.5); }
+    
+    .cblock { padding: 36px 28px; background: #0D0D0D; }
+    .clayout { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    @media (max-width: 768px) { .clayout { grid-template-columns: 1fr; } }
+    
+    .cinfo { display: flex; flex-direction: column; gap: 10px; }
+    .ccard { background: #151515; border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; padding: 14px 16px; display: flex; align-items: center; gap: 12px; }
+    .ccard-ico { width: 34px; height: 34px; background: rgba(37,99,235,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #60a5fa; font-size: 17px; flex-shrink: 0; }
+    .ccard-lbl { font-size: 10px; color: rgba(255,255,255,0.35); margin-bottom: 2px; }
+    .ccard-val { font-size: 13px; color: #fff; font-weight: 500; }
+    
+    .qform { background: #151515; border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .qform-title { font-size: 16px; font-weight: 600; color: #fff; margin-bottom: 8px; }
+    .qform input { background: #1e1e1e; border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 10px 12px; font-size: 13px; color: #fff; width: 100%; font-family: inherit; outline: none; }
+    .qform input::placeholder { color: rgba(255,255,255,0.25); }
+    
+    .footer { background: #050505; border-top: 1px solid rgba(255,255,255,0.06); padding: 14px 28px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer p { font-size: 11px; color: rgba(255,255,255,0.22); }
+    
+    .page-content { display: none; }
+    .page-content.visible { display: block; }
+  </style>
+</head>
+<body>
+
+<div class="site">
+  <div class="nav">
+    <span class="nav-logo">DigitalStudio</span>
+    <div class="nav-links">
+      <span>Главная</span>
+      <span>Разработка сайтов</span>
+      <span>Telegram-боты</span>
+      <span>SEO</span>
+    </div>
+    <button class="wbtn sm" onclick="openTelegramForm(&#39;Есть вопрос&#39;)">Связаться</button>
+  </div>
+
+  <div class="page-nav">
+    <button class="wbtn sm active" onclick="showPage(&#39;home&#39;,this)">Главная /</button>
+    <button class="wbtn sm" onclick="showPage(&#39;web&#39;,this)">/website-development</button>
+    <button class="wbtn sm" onclick="showPage(&#39;bots&#39;,this)">/telegram-bots</button>
+    <button class="wbtn sm" onclick="showPage(&#39;seo&#39;,this)">/seo-promotion</button>
+  </div>
+
+  <div id="page-home" class="page-content visible">
+    <div class="hero">
+      <div class="badge">IT-решения для бизнеса · Ташкент</div>
+      <h1>Разработка сайтов, <em>Telegram-ботов</em><br>и SEO-продвижение</h1>
+      <p>Создаём современные сайты, автоматизируем бизнес через Telegram-ботов и выводим компании в ТОП поисковых систем.</p>
+      <div class="hero-btns">
+        <button class="wbtn lg" onclick="openTelegramForm(&#39;Нужна консультация по разработке сайта&#39;)">Получить консультацию</button>
+        <button class="wbtn lg" onclick="openTelegramForm(&#39;Хочу узнать подробнее об услугах&#39;)">Посмотреть услуги</button>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="slabel">Услуги</div>
+      <div class="stitle">Наши услуги</div>
+      <div class="cards">
+        <div class="card">
+          <div class="card-ico"><i class="ti ti-layout-2"></i></div>
+          <h3>Разработка сайтов</h3>
+          <ul><li>Лендинги</li><li>Корпоративные сайты</li><li>Интернет-магазины</li><li>CRM системы</li></ul>
+        </div>
+        <div class="card">
+          <div class="card-ico"><i class="ti ti-brand-telegram"></i></div>
+          <h3>Telegram-боты</h3>
+          <ul><li>Автоматизация бизнеса</li><li>Интернет-магазины</li><li>Онлайн-запись</li><li>Интеграции</li></ul>
+        </div>
+        <div class="card">
+          <div class="card-ico"><i class="ti ti-chart-line"></i></div>
+          <h3>SEO-продвижение</h3>
+          <ul><li>Техническое SEO</li><li>Контент-маркетинг</li><li>Продвижение сайтов</li><li>Аналитика</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="slabel">Преимущества</div>
+      <div class="stitle">Почему выбирают нас</div>
+      <div class="why-grid">
+        <div class="why-item"><span class="why-n">01</span><p>Более 5 лет опыта в разработке</p></div>
+        <div class="why-item"><span class="why-n">02</span><p>Индивидуальный подход к каждому проекту</p></div>
+        <div class="why-item"><span class="why-n">03</span><p>Современные технологии и стек</p></div>
+        <div class="why-item"><span class="why-n">04</span><p>Поддержка после запуска проекта</p></div>
+        <div class="why-item"><span class="why-n">05</span><p>Прозрачные сроки и стоимость</p></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="slabel">Процесс</div>
+      <div class="stitle">Этапы работы</div>
+      <div class="steps">
+        <div class="step"><div class="step-dot">1</div><p>Анализ проекта</p></div>
+        <div class="step"><div class="step-dot">2</div><p>Подготовка ТЗ</p></div>
+        <div class="step"><div class="step-dot">3</div><p>Разработка</p></div>
+        <div class="step"><div class="step-dot">4</div><p>Тестирование</p></div>
+        <div class="step"><div class="step-dot">5</div><p>Запуск</p></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="cblock">
+      <div class="slabel">Контакты</div>
+      <div class="stitle">Связаться с нами</div>
+      <div class="clayout">
+        <div class="cinfo">
+          <div class="ccard">
+            <div class="ccard-ico"><i class="ti ti-phone"></i></div>
+            <div><div class="ccard-lbl">Телефон / WhatsApp</div><div class="ccard-val">+998 90 018 97 12</div></div>
+          </div>
+          <div class="ccard">
+            <div class="ccard-ico"><i class="ti ti-mail"></i></div>
+            <div><div class="ccard-lbl">Почта</div><div class="ccard-val">ai.f.aiva303@gmail.com</div></div>
+          </div>
+          <div class="ccard">
+            <div class="ccard-ico"><i class="ti ti-brand-telegram"></i></div>
+            <div><div class="ccard-lbl">Telegram</div><div class="ccard-val">@dadauk</div></div>
+          </div>
+          <div class="ccard" style="border-color:rgba(37,99,235,0.25);">
+            <div class="ccard-ico" style="background:rgba(37,99,235,0.2);"><i class="ti ti-clock"></i></div>
+            <div><div class="ccard-lbl">Время работы</div><div class="ccard-val">Пн–Пт, 9:00–18:00</div></div>
+          </div>
+        </div>
+
+        <div class="qform">
+          <div class="qform-title">Оставить заявку</div>
+          <input type="text" id="qname" placeholder="Ваше имя">
+          <input type="tel" id="qphone" placeholder="Телефон +998...">
+          <input type="text" id="qservice" placeholder="Услуга (разработка, SEO, бот)">
+          <button class="wbtn full" onclick="submitTelegramForm()">
+            <i class="ti ti-brand-telegram"></i> Написать в Telegram
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-web" class="page-content">
+    <div class="section">
+      <div class="slabel">/ website-development</div>
+      <h1 style="font-size:22px;font-weight:600;color:#fff;margin-bottom:14px;">Разработка сайтов под ключ</h1>
+      <div style="background:#151515;border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,0.07);">
+        <p style="font-size:12px;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:12px;">Создаём современные сайты с адаптивным дизайном, высокой скоростью и SEO-оптимизацией.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Лендинги</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Корпоративные</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Интернет-магазины</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">CRM и B2B</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-bots" class="page-content">
+    <div class="section">
+      <div class="slabel">/ telegram-bots</div>
+      <h1 style="font-size:22px;font-weight:600;color:#fff;margin-bottom:14px;">Разработка Telegram-ботов для бизнеса</h1>
+      <div style="background:#151515;border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,0.07);">
+        <p style="font-size:12px;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:12px;">Автоматизируем продажи, обслуживание клиентов и внутренние процессы через Telegram.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Онлайн-заказы</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">CRM-интеграция</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Рассылки</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Онлайн-запись</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-seo" class="page-content">
+    <div class="section">
+      <div class="slabel">/ seo-promotion</div>
+      <h1 style="font-size:22px;font-weight:600;color:#fff;margin-bottom:14px;">SEO-продвижение сайтов</h1>
+      <div style="background:#151515;border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,0.07);">
+        <p style="font-size:12px;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:12px;">Привлекаем клиентов из Google и Яндекс без постоянных затрат на рекламу.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Технический аудит</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Оптимизация контента</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Ссылочная масса</span><span style="font-size:11px;background:rgba(37,99,235,0.1);color:#60a5fa;border:1px solid rgba(37,99,235,0.25);border-radius:20px;padding:3px 10px;">Аналитика</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 DigitalStudio · Ташкент · +998 90 018 97 12</p>
+    <p>ai.f.aiva303@gmail.com · @dadauk</p>
+  </div>
+</div>
+
+<script>
+  function showPage(id, btn) {
+    document.querySelectorAll('.page-content').forEach(el => el.classList.remove('visible'));
+    document.querySelectorAll('.page-nav .wbtn').forEach(el => el.classList.remove('active'));
+    document.getElementById('page-' + id).classList.add('visible');
+    btn.classList.add('active');
+  }
+
+  function openTelegramForm(message) {
+    const text = encodeURIComponent(message);
+    window.open(`https://t.me/dadauk?text=${text}`, '_blank');
+  }
+
+  function submitTelegramForm() {
+    const name = document.getElementById('qname').value.trim();
+    const phone = document.getElementById('qphone').value.trim();
+    const service = document.getElementById('qservice').value.trim();
+
+    if (!name || !phone) {
+      alert('Заполните имя и телефон');
+      return;
+    }
+
+    const text = `Здравствуйте!\n\n👤 Имя: ${name}\n📞 Телефон: ${phone}${service ? '\n🛠 Услуга: ' + service : ''}\n\nМне нужна консультация.`;
+    const encoded = encodeURIComponent(text);
+    
+    window.open(`https://t.me/dadauk?text=${encoded}`, '_blank');
+
+    document.getElementById('qname').value = '';
+    document.getElementById('qphone').value = '';
+    document.getElementById('qservice').value = '';
+  }
+</script>
+
+
+
+</body></html>
